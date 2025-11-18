@@ -1,6 +1,23 @@
 <?php
 
+use App\Http\Controllers\AccountController;
+use App\Http\Controllers\Auth\ForgotPasswordController;
+use App\Http\Controllers\Auth\LoginController;
+use App\Http\Controllers\Auth\RegisterController;
+use App\Http\Controllers\Auth\ResetPasswordController;
+use App\Http\Controllers\HomeController;
+use App\Http\Controllers\HRController;
+use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\Request;
 use Illuminate\Support\Facades\Route;
+
+
+
+
+
+
+
+
 
 /** for side bar menu active */
 function set_active($route) {
@@ -17,7 +34,7 @@ function set_show($route) {
     return Request::path() == $route ? 'show' : '';
 }
 
-Route::get('/', function () {
+Route::get('/login', function () {
     return view('auth.login');
 });
 
@@ -27,6 +44,7 @@ Route::group(['middleware'=>'auth'],function()
     {
         return view('dashboard.home');
     });
+    
     Route::get('home',function()
     {
         return view('dashboard.home');
@@ -104,6 +122,10 @@ Route::group(['namespace' => 'App\Http\Controllers'],function()
             Route::post('department/save', 'saveRecorddepartment')->name('hr/department/save');
             Route::post('department/delete', 'deleteRecorddepartment')->name('hr/department/delete');
         });
+    });
+
+    Route::get('/' , function() {
+        return view('landing.index');
     });
 });
 

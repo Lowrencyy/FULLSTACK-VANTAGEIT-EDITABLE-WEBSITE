@@ -24,7 +24,7 @@ class HRController extends Controller
         // Get the latest user ID and generate the next employee ID
         $latestUser = User::orderBy('id', 'DESC')->first();
         $userId     = $latestUser ? (int) substr($latestUser->user_id, 4) + 1 : 1;
-        $employeeId = 'KH_' . str_pad($userId, 3, '0', STR_PAD_LEFT); // Zero pad to always show 3 digits
+        $employeeId = 'VIT_' . str_pad($userId, 3, '0', STR_PAD_LEFT); // Zero pad to always show 3 digits
 
         // Retrieve necessary data for the view
         $roleName = DB::table('role_type_users')->get();
