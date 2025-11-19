@@ -142,6 +142,7 @@
                 </button>
             </div>
             <div class="max-h-[calc(theme('height.screen')_-_180px)] p-4 overflow-y-auto">
+                {{-- form for create employee  --}}
                 <form class="create-form" id="create-form" action="{{ route('hr/employee/save') }}" method="POST" enctype="multipart/form-data">
                     @csrf
                     <input type="hidden" value="" name="id" id="id">

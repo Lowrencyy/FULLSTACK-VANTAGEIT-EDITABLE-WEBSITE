@@ -131,7 +131,7 @@
                     <!-- Start Atribute Navigation -->
                     <div class="attr-nav attr-box">
                         <ul>
-                            <button class="btn btn-primary"><a href="./login.html">Login</a></button>
+                            <button class="btn btn-primary"><a href="/login">Login</a></button>
                             <li class="side-menu">
                             <a href="#">
                                 <span class="bar-1"></span>

@@ -36,6 +36,19 @@
                 </div>
                 <div class="mt-10">
                     <button type="submit" class="w-full text-white btn bg-custom-500 border-custom-500 hover:text-white hover:bg-custom-600 hover:border-custom-600 focus:text-white focus:bg-custom-600 focus:border-custom-600 focus:ring focus:ring-custom-100 active:text-white active:bg-custom-600 active:border-custom-600 active:ring active:ring-custom-100 dark:ring-custom-400/20">Sign In</button>
+
+                <a href="/" 
+                class="mt-3  text-black btn 
+                bg-orange-600 border-orange-600
+                hover:bg-orange-700 hover:border-orange-700
+                focus:bg-orange-700 focus:border-orange-700 focus:ring focus:ring-orange-300
+                active:bg-orange-800 active:border-orange-800 active:ring-orange-400
+                text-center block py-2.5">
+                   <strong> Back To Home Page</strong>
+                </a>
+
+
+
                 </div>
 
                 <div class="relative text-center my-9 before:absolute before:top-3 before:left-0 before:right-0 before:border-t before:border-t-slate-200 dark:before:border-t-zink-500">

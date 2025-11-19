@@ -7,10 +7,25 @@ use App\Http\Controllers\Auth\RegisterController;
 use App\Http\Controllers\Auth\ResetPasswordController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\HRController;
+use App\Http\Controllers\PageEditorController;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Request;
 use Illuminate\Support\Facades\Route;
 
+
+Route::middleware('auth')->prefix('page')->group(function () {
+    Route::controller(PageEditorController::class)->group(function () {
+
+        Route::get('banner', 'banner')->name('page.banner');
+        Route::get('mission-vision', 'missionVision')->name('page.mission');
+        Route::get('objective', 'objective')->name('page.objective');
+        Route::get('why-choose', 'whyChoose')->name('page.why');
+        Route::get('services', 'services')->name('page.services');
+        Route::get('contact', 'contact')->name('page.contact');
+        Route::get('footer', 'footer')->name('page.footer');
+
+    });
+});
 
 
 

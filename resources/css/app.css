@@ -1,0 +1,14 @@
+/* Force active highlight */
+.sidebar a.active {
+    background: var(--vertical-menu-item-bg-active, #e5f0ff) !important;
+    color: var(--vertical-menu-item-active, #2563eb) !important;
+}
+
+/* Sub menu active */
+.sidebar .dropdown-content a.active {
+    color: var(--vertical-menu-sub-item-active, #2563eb) !important;
+}
+
+.sidebar .dropdown-content a.active::before {
+    background: var(--vertical-menu-sub-item-active, #2563eb) !important;
+}
