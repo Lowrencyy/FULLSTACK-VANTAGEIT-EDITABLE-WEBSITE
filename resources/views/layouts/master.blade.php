@@ -13,6 +13,7 @@
     <script src="{{ URL::to('assets/js/layout.js') }}"></script>
     <!-- StarCode CSS -->
     <link rel="stylesheet" href="{{ URL::to('assets/css/starcode2.css') }}">
+    <link rel="stylesheet" href="{{ asset('style.css') }}">
     
     <style>
         .invalid-feedback {

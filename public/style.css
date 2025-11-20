@@ -1,0 +1,18 @@
+.objective-image-wrapper {
+    width: 100%;
+    max-width: 800px;        /* max size parang 800 width */
+    aspect-ratio: 8 / 7;     /* katumbas ng 800x700 */
+    overflow: hidden;        /* cut yung sobra para hindi lumagpas */
+    margin: 0 auto;          /* optional: center sa column */
+}
+
+.objective-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;       /* hindi magkukulang, hindi sosobra, auto-crop */
+    display: block;
+}
+
+.bg-dblue{
+    background-color: rgb(9, 49, 102);
+}
